@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GMC Standard Operating Procedures</title>
+<meta name="description" content="Standard Operating Procedures of the Grants and Management Committee (GMC) — formation, administration, awards process, payments, treasury, and governance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+
+<div class="shell">
+
+  <div class="sidebar-scrim" id="scrim"></div>
+
+  <aside class="sidebar" id="sidebar" aria-label="Table of contents">
+    <div class="brand">
+      <span class="mark">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 L20 7 V17 L12 22 L4 17 V7 Z"/><path d="M12 2 V22 M4 7 L20 17 M20 7 L4 17"/></svg>
+      </span>
+      <div class="brand-title">Grants &amp; Management Committee</div>
+      <div class="brand-sub">Standard Operating Procedures</div>
+    </div>
+
+    <div class="search-wrap">
+      <div class="search-box">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input id="searchInput" type="search" placeholder="Search the SOP…" aria-label="Search document">
+      </div>
+      <div class="search-count" id="searchCount"></div>
+    </div>
+
+    <ul class="nav" id="navList">
+<li class="navitem">
+  <a href="#formation-of-the-committee" class="navlink" data-target="formation-of-the-committee">
+    <span class="navnum">01</span><span class="navtitle">Formation of the Committee</span>
+  </a>
+  
+</li>
+<li class="navitem">
+  <a href="#subcommittees" class="navlink" data-target="subcommittees">
+    <span class="navnum">02</span><span class="navtitle">Subcommittees</span>
+  </a>
+  <ul class="subnav"><li><a href="#subcommittee-composition" data-target="subcommittee-composition">Subcommittee Composition</a></li><li><a href="#application-review" data-target="application-review">Application Review</a></li></ul>
+</li>
+<li class="navitem">
+  <a href="#communication-code-of-conduct" class="navlink" data-target="communication-code-of-conduct">
+    <span class="navnum">03</span><span class="navtitle">Communication Code Of Conduct</span>
+  </a>
+  
+</li>
+<li class="navitem">
+  <a href="#administrator" class="navlink" data-target="administrator">
+    <span class="navnum">04</span><span class="navtitle">Administrator</span>
+  </a>
+  <ul class="subnav"><li><a href="#hiring-process" data-target="hiring-process">Hiring Process</a></li><li><a href="#administrator-responsibilities" data-target="administrator-responsibilities">Administrator Responsibilities</a></li><li><a href="#compensation-and-benefits" data-target="compensation-and-benefits">Compensation And Benefits</a></li></ul>
+</li>
+<li class="navitem">
+  <a href="#new-member-onboarding" class="navlink" data-target="new-member-onboarding">
+    <span class="navnum">05</span><span class="navtitle">New Member Onboarding</span>
+  </a>
+  
+</li>
+<li class="navitem">
+  <a href="#temporary-member-replacement" class="navlink" data-target="temporary-member-replacement">
+    <span class="navnum">06</span><span class="navtitle">Temporary Member Replacement</span>
+  </a>
+  
+</li>
+<li class="navitem">
+  <a href="#meetings" class="navlink" data-target="meetings">
+    <span class="navnum">07</span><span class="navtitle">Meetings</span>
+  </a>
+  <ul class="subnav"><li><a href="#meeting-types" data-target="meeting-types">Meeting Types</a></li><li><a href="#scheduling" data-target="scheduling">Scheduling</a></li><li><a href="#agenda" data-target="agenda">Agenda</a></li></ul>
+</li>
+<li class="navitem">
+  <a href="#awards-process" class="navlink" data-target="awards-process">
+    <span class="navnum">08</span><span class="navtitle">Awards Process</span>
+  </a>
+  <ul class="subnav"><li><a href="#assessment-of-awards" data-target="assessment-of-awards">Assessment of Awards</a></li><li><a href="#conflicts-of-interest" data-target="conflicts-of-interest">Conflicts of Interest</a></li><li><a href="#awarded-amounts" data-target="awarded-amounts">Awarded Amounts</a></li><li><a href="#defer-to-pdao" data-target="defer-to-pdao">Defer To PDAO</a></li><li><a href="#decision-award-language" data-target="decision-award-language">Decision Award Language</a></li><li><a href="#final-slate-voting" data-target="final-slate-voting">Final Slate Voting</a></li></ul>
+</li>
+<li class="navitem">
+  <a href="#bounty-incentives" class="navlink" data-target="bounty-incentives">
+    <span class="navnum">09</span><span class="navtitle">Bounty Incentives</span>
+  </a>
+  
+</li>
+<li class="navitem">
+  <a href="#payments" class="navlink" data-target="payments">
+    <span class="navnum">10</span><span class="navtitle">Payments</span>
+  </a>
+  <ul class="subnav"><li><a href="#payment-creation" data-target="payment-creation">Payment Creation</a></li><li><a href="#swap-creation---usdc" data-target="swap-creation---usdc">Swap Creation - USDC</a></li><li><a href="#rpl-calculations" data-target="rpl-calculations">RPL Calculations </a></li><li><a href="#committee-stipends" data-target="committee-stipends">Committee Stipends</a></li></ul>
+</li>
+<li class="navitem">
+  <a href="#treasury---stablecoin" class="navlink" data-target="treasury---stablecoin">
+    <span class="navnum">11</span><span class="navtitle">Treasury - Stablecoin</span>
+  </a>
+  
+</li>
+<li class="navitem">
+  <a href="#decision-making-1" class="navlink" data-target="decision-making-1">
+    <span class="navnum">12</span><span class="navtitle">Decision Making</span>
+  </a>
+  
+</li>
+<li class="navitem">
+  <a href="#documentation" class="navlink" data-target="documentation">
+    <span class="navnum">13</span><span class="navtitle">Documentation</span>
+  </a>
+  <ul class="subnav"><li><a href="#standard-operating-procedures" data-target="standard-operating-procedures">Standard Operating Procedures</a></li><li><a href="#member-activity-sheet" data-target="member-activity-sheet">Member Activity Sheet</a></li><li><a href="#calendar" data-target="calendar">Calendar</a></li><li><a href="#awards-ledger" data-target="awards-ledger">Awards Ledger</a></li></ul>
+</li>
+<li class="navitem">
+  <a href="#community-reporting" class="navlink" data-target="community-reporting">
+    <span class="navnum">14</span><span class="navtitle">Community Reporting</span>
+  </a>
+  
+</li>
+<li class="navitem">
+  <a href="#review" class="navlink" data-target="review">
+    <span class="navnum">15</span><span class="navtitle">Review</span>
+  </a>
+  
+</li>
+<li class="navitem">
+  <a href="#continual-improvement" class="navlink" data-target="continual-improvement">
+    <span class="navnum">16</span><span class="navtitle">Continual Improvement</span>
+  </a>
+  
+</li>
+    </ul>
+
+    <div class="sidebar-foot">
+      Source: RPIP-26 &amp; committee decisions<br>
+      Rendered for community reference
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <button class="menu-toggle" id="menuToggle" aria-label="Open table of contents" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <div class="topbar-title">GMC Standard Operating Procedures</div>
+    </div>
+
+    <main id="main-content">
+      <header class="doc-header">
+        <div class="doc-eyebrow">Reference &middot; Living document</div>
+        <h1 class="doc-title">Standard Operating Procedures</h1>
+        <p class="doc-lede">How the Grants and Management Committee is formed, staffed, and run &mdash; from awards and payments to treasury management and governance votes. Minor edits for clarity may be made by the administrator; substantive changes follow the Decision Making process below.</p>
+        <div class="doc-meta">
+          <span>Committee &middot; <strong>GMC</strong></span>
+          <span>Founding authority &middot; <strong>RPIP-26</strong></span>
+          <span>Sections &middot; <strong>16</strong></span>
+        </div>
+      </header>
+
+      <div class="doc-body" id="docBody">
+<section class="doc-section" id="formation-of-the-committee" data-num="01">
+  <div class="section-head">
+    <span class="section-num">01</span>
+    <h1>Formation of the Committee</h1>
+  </div>
+  <div class="section-body">
+  
+<p>The Grants and Management Committee’s chief mission <span class="ob-strong">SHALL</span> be to distribute Grants and Bounties, retrospectively and prospectively, in order to harness the community’s talent to further the goals of the protocol. The GMC consists of nine members appointed by the protocol DAO during a yearly election cycle. The GMC was founded upon the passage of RPIP-15, which is superseded by RPIP-18, and then superseded by <a href="https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-26.md">RPIP-26</a>.</p>
+
+  </div>
+</section>
+<section class="doc-section" id="subcommittees" data-num="02">
+  <div class="section-head">
+    <span class="section-num">02</span>
+    <h1>Subcommittees</h1>
+  </div>
+  <div class="section-body">
+  
+<p>In order to optimize efficiency and workload, the GMC may utilize subcommittees when application volume or other operational needs make dividing the committee’s workload beneficial. Subcommittees are currently frozen, with all committee members reviewing all applications.</p>
+<h2 id="subcommittee-composition">Subcommittee Composition</h2>
+<p>There are currently no active preset subcommittees. The previous three-subcommittee structure has been suspended due to the reduced number of applications and the committee’s smaller membership.</p>
+<p>Rather than establish a new subcommittee structure before it is needed, all committee members will review and participate in decisions on all applications.</p>
+<p>The GMC may reinstate subcommittees if application volume, workload, or other circumstances make them useful again. The appropriate composition and structure of those subcommittees will be determined at that time based on the committee’s membership and operational needs.</p>
+<p>The administrator retains the ability to recommend the formation of subcommittees or customized review groups when appropriate.</p>
+<h2 id="application-review">Application Review</h2>
+<p>While subcommittees are frozen, applications will be assigned to the entire committee for review. All committee members are encouraged to review, provide feedback on, and participate in decisions for each application.</p>
+<p>If the volume or nature of applications makes review by the entire committee inefficient, the GMC may determine that subcommittees should be reinstated. At that time, the committee will establish an appropriate structure and application delegation process before dividing applications among subcommittees.</p>
+
+  </div>
+</section>
+<section class="doc-section" id="communication-code-of-conduct" data-num="03">
+  <div class="section-head">
+    <span class="section-num">03</span>
+    <h1>Communication Code Of Conduct</h1>
+  </div>
+  <div class="section-body">
+  
+<p>When discussing applications, GMC members shall adhere to fundamental communication principles such as ensuring clarity, avoiding misunderstandings, and refraining from making promises that cannot be kept.</p>
+<h3 id="clear-communication-and-certainty-transparency">Clear Communication and Certainty Transparency</h3>
+<ul>
+<li><p>Members are expected to communicate clearly and unambiguously, avoiding statements that may be misinterpreted. Members are expected to clearly express their level of certainty on any given matter; if uncertainty exists, members must explicitly acknowledge it.</p></li>
+</ul>
+<h3 id="majority-opinion-representation">Majority Opinion Representation</h3>
+<ul>
+<li><p>When expressing personal opinions on matters discussed within the committee, members must make it explicit that their views are personal and not representative of the committee majority opinion. For instance, consider phrases like, "In my personal view, X appears to be the best way to Y based on our discussions."</p></li>
+</ul>
+<h3 id="acknowledging-committee-divisions">Acknowledging Committee Divisions</h3>
+<ul>
+<li><p>In cases where there is a divergence of opinions within the committee, members should acknowledge the diversity of perspectives. For example, use phrases like, "While I lean towards X when trying to achieve Y, it's important to note that there are varying opinions within the committee."</p></li>
+</ul>
+<h3 id="formal-clarification-process">Formal Clarification Process</h3>
+<ul>
+<li><p>If a member expresses a personal preference that hasn't been discussed within the committee, encourage formal committee discussions before making decisions. For instance, consider stating, "While I personally prefer X, it hasn't been formally discussed within the committee. I suggest we bring it up for collective consideration to ensure alignment."</p></li>
+</ul>
+<h3 id="timely-responses">Timely Responses</h3>
+<ul>
+<li><p>If asked a question you are uncertain about, inform the questionnaire that more information will be provided at a specified time and adhere to the communicated timeline.</p></li>
+</ul>
+<h3 id="decision-privacy">Decision Privacy</h3>
+<p>If the GMC has decided on an application, members shall refrain from talking about the outcome before the official announcement. If a grantee or rejected applicant inquires about a decision, the GMC members shall refer to the official decision. If they wish, they can give personal context or commentary about the decision to clarify the thought / decision process for the sake of transparency.</p>
+<h3 id="constructive-criticism">Constructive Criticism</h3>
+<p>GMC members bear the responsibility to gently correct any inaccuracies or misstatements observed within discussions. Whether through private or public channels, members should actively seek to rectify errors and welcome corrections as part of maintaining the integrity of the committee's communication standards.</p>
+<h3 id="confidentiality-of-private-gmc-communications">Confidentiality of Private GMC Communications</h3>
+<p>Members will refrain from disseminating content from private communications if such information could be perceived as insensitive or damaging to community relations.</p>
+<ul>
+
+</ul>
+
+  </div>
+</section>
+<section class="doc-section" id="administrator" data-num="04">
+  <div class="section-head">
+    <span class="section-num">04</span>
+    <h1>Administrator</h1>
+  </div>
+  <div class="section-body">
+  
+<p>The expanded GMC Administrator role's responsibilities will include: meeting coordinator, awards facilitator, spokesperson, grants and bounties liaison, treasurer, and governance author.</p>
+<h2 id="hiring-process">Hiring Process</h2>
+<h3 id="job-posting">Job Posting</h3>
+<ul>
+<li><p>The GMC will publish an open job posting for a part-time GMC Administrator position with a 1-year term. The posting will include the position's title, responsibilities, qualifications, expected time commitment, and compensation.</p></li>
+<li><p>The job posting will be accessible to the public, allowing interested candidates to submit their applications within a designated 14-day window.</p></li>
+</ul>
+<h3 id="application-review-and-interview">Application Review and Interview</h3>
+<ul>
+<li><p>The Grants and Management Committee (GMC) will review the received applications once the application window closes.</p></li>
+<li><p>The GMC will conduct interviews with shortlisted candidates to assess their suitability for the role.</p>
+<ul>
+<li><p>The interviews may include a combination of virtual or in-person meetings, skill assessments, and reference checks.</p></li>
+</ul></li>
+</ul>
+<h3 id="decision-making">Decision-Making</h3>
+<ul>
+<li><p>After the interviews and evaluations are complete, the GMC will deliberate and make a decision regarding the candidate selection. The decision will be made through a single choice vote, where each member of the GMC selects their preferred candidate from the pool of applicants. The candidate who receives more than 50% of the votes cast by the GMC members will be selected. In the event that nobody meets the threshold (no candidate receives more than 50% of the votes), or if multiple candidates receive an equal number of votes, The GMC has 7 days to engage in further discussions to reevaluate the candidates, review their qualifications, and reconsider their merits.</p></li>
+<li><p>Within 7 days they will hold another single choice vote to choose their preferred candidate (ie, the result of a second round will come within 14 days of the application window closing). This 7 day discussion process repeats itself until a candidate is successfully chosen.</p></li>
+<li><p>The decision will be based on the candidate's qualifications, experience, alignment with the organization's values, and their ability to fulfill the position's responsibilities effectively.</p></li>
+</ul>
+<h3 id="transition-and-renewal-of-administrators-term">Transition and Renewal of Administrator's Term</h3>
+<p>To ensure a smooth transition and maintain operational continuity, the committee will assess the administrator's term one month prior to its end. At that point, the committee will have two options:</p>
+<ul>
+<li><p>Term Extension: The committee may choose to extend the current administrator's term by one year, provided they have been performing effectively and meeting the organization's expectations. This allows for continuity in their role and provides stability within the position.</p></li>
+<li><p>Hiring Process Initiation: Alternatively, the committee may decide to initiate the hiring process outlined below, seeking potential applicants for the position. This proactive approach ensures a seamless transition if a new candidate is selected.</p></li>
+</ul>
+<h3 id="contingency-plan-for-gmc-administrator-removal-and-replacement">Contingency Plan for GMC Administrator Removal and Replacement</h3>
+<h4 id="consensus-vote-for-removal">Consensus Vote for Removal</h4>
+<ul>
+<li><p>Any committee member can formally request a vote to remove the current GMC administrator by bringing the matter to the attention of the committee.</p>
+<ul>
+<li><p>The request will initiate a consensus vote among the committee members, where they will collectively decide on the removal. A majority vote of greater than 50% is required for removal.</p></li>
+</ul></li>
+</ul>
+<h4 id="committee-member-replacement">Committee Member Replacement</h4>
+<ul>
+<li><p>If the GMC Administrator role is vacant at any time, the GMC <span class="ob-strong">SHALL</span>, within at most 3 days, select a current GMC member to act as interim administrator during the hiring process. This selection is based on a vote, with the highest vote receiver being selected. In the event of a tie, the pDAO treasurer will cast the tie breaking vote. The backup will receive compensation equivalent to the administrator's compensation during the time the backup serves.</p></li>
+<li><p>The backup committee member will ensure the smooth functioning of the administrator's duties until a replacement is hired.</p></li>
+</ul>
+<h4 id="replacement-hiring-process">Replacement Hiring Process</h4>
+<ul>
+<li><p>Upon the initiation of the replacement hiring process, the GMC will promptly begin the recruitment procedure outlined in the standard hiring process mentioned above.</p></li>
+<li><p>The job posting for the administrator position will be updated to indicate the urgency of the situation and the need for an emergency replacement.</p></li>
+</ul>
+<h2 id="administrator-responsibilities">Administrator Responsibilities</h2>
+<ul>
+<li><p><strong>Meeting Coordinator</strong> <strong>/ Scheduler</strong> - Ensuring equitable participation and fostering respectful discussions within the committee. Providing timely reminders for deadlines and important action items.</p></li>
+<li><p><strong>Awards Facilitator</strong> - Facilitating the rolling awards process. Maintaining accurate records and documentation, including scoring processes and relevant spreadsheets.</p></li>
+<li><p><strong>Spokesperson</strong> - Leading discussions and drafting official GMC statements and proposals on the DAO forum. Collaborating with the community to enhance GMC processes and communicating improvements effectively. Reporting to the community regularly on committee member activity.</p></li>
+<li><p><strong>Grants and Bounties Liaison</strong> - Effectively communicating with members and the wider community on the cultivation of individual grants, and bounties. Verifying work has been completed before payments are sent.</p></li>
+<li><p><strong>Treasurer</strong> - Maintaining treasury sheet, verifying project payment status’, creating a json file for transactions, publishing reports including <mark>initial funds available, new income received, funds deployed (including locations, amounts, and justifications for each platform), final funds available, and a list of the active MC members.</mark></p></li>
+<li><p><strong>Governance Author</strong> - Drafting RPIPs and pushing forward governance initiatives.</p></li>
+</ul>
+<h2 id="compensation-and-benefits">Compensation And Benefits</h2>
+<p><mark>The position will offer a monthly payment of $3,750* in RPL paid regularly over a span of 12 months. The amount in RPL is calculated at the time of passage of RPIP-26,</mark> Aug 18, 2023, 6:48 AM UTC. The amount is subject to recalculation based on section 7.3.2. (large grants).</p>
+<p><strong>Update:</strong> On March 17, 2024, the GMC voted to increase the compensation to $5,000 a month.</p>
+<p><a href="https://discord.com/channels/1109303903767507016/1204515886304858133/1219069164598329414">Link To Discussion</a></p>
+<p><strong>Update:</strong> On August 9, 2024 the GMC voted to increase the compensation to $5,375 a month.</p>
+<p><a href="https://discord.com/channels/1109303903767507016/1270464780603228241/1271447220390199319">Link To Discussion</a></p>
+<p><strong>Update:</strong> On August 1, 2025 the GMC decreased the compensation to $3,500 due to the reduced workload.</p>
+<p><a href="https://discord.com/channels/1109303903767507016/1400204506284953710/1400991798158954618">Link To Discussion</a></p>
+
+  </div>
+</section>
+<section class="doc-section" id="new-member-onboarding" data-num="05">
+  <div class="section-head">
+    <span class="section-num">05</span>
+    <h1>New Member Onboarding</h1>
+  </div>
+  <div class="section-body">
+  
+<p>There will be a meeting held by the administrator to orient new committee members upon their joining. The meeting is optional for existing or previous members. The administrator will review the standard operating procedures and assign each new member to a subcommittee. New members will be provided access to all internal GMC documents. They will be added to the GMC Google Calendar. The administrator will answer any questions new members have. Maverick, or another Rocket Pool Discord member with the proper permissions will add that member to the GMC role.</p>
+
+  </div>
+</section>
+<section class="doc-section" id="temporary-member-replacement" data-num="06">
+  <div class="section-head">
+    <span class="section-num">06</span>
+    <h1>Temporary Member Replacement</h1>
+  </div>
+  <div class="section-body">
+  
+<ul>
+<li><p>The member seeking replacement <span class="ob-strong">MUST</span> declare how many GMC rounds they will be missing.</p></li>
+<li><p>The leave of absence <span class="ob-mild">MAY</span> be up to, but <span class="ob-neg">SHALL NOT</span> exceed 3 GMC rounds, starting from the following round.</p></li>
+<li><p>The leaving member <span class="ob-mild">MAY</span> return earlier than originally declared, but they <span class="ob-neg">SHALL NOT</span> return to participate in decisions in the middle of an active round. They will be reinstated the following round.</p></li>
+<li><p>A majority vote of 5 out of 8 members is required to honor the request. GMC members <span class="ob-strong">SHALL</span> have seven days to approve, deny, or abstain from the request. If the request is unsuccessful, normal replacement procedures outlined in RPIP-10 will take effect.</p></li>
+<li><p>The next highest vote recipient from the previous election <span class="ob-strong">SHALL</span> be offered the seat, with the Management Committee going down the list of vote-receiving nominees until the position is filled. They <span class="ob-strong">SHALL</span> be communicated the length of the position.</p></li>
+<li><p>Following the maximum duration of three GMC rounds, the member on leave <span class="ob-mild">MAY</span> request an extension for an additional three GMC rounds. - - This extension does not prolong their term beyond the next election.</p></li>
+<li><p>If the departing member does not declare their return IMMEDIATELY (48 hours) after the end of their leave, the replacement member will be permanently instated until the conclusion of the current election year.</p></li>
+<li><p>The committee member who is temporarily stepping down <span class="ob-strong">SHALL</span> be replaced on the multisignature wallet by the new member for the duration of the vacancy.</p></li>
+</ul>
+<p><a href="https://discord.com/channels/1109303903767507016/1212406836876279901/1214386075548778506">Link To Discussion</a></p>
+
+  </div>
+</section>
+<section class="doc-section" id="meetings" data-num="07">
+  <div class="section-head">
+    <span class="section-num">07</span>
+    <h1>Meetings</h1>
+  </div>
+  <div class="section-body">
+  
+<h2 id="meeting-types">Meeting Types</h2>
+<h3 id="retrospective">Retrospective</h3>
+<p>The weekly meeting directly following an awards announcement will use the retrospective format. It will collect the following data from committee members: ‘What Went Well’, and ‘To Improve’. A goal of that meeting will be to curate ‘Action Items’.</p>
+<h3 id="application-discussion">Application Discussion</h3>
+<p>There will be an application discussion meeting held for each subcommittee. The agenda for the meeting will be composed by the administrator in Sesh. Each application will be discussed in rounds and members will signal their current stance, and then inform the administrator of any negotiation questions. The admin will confirm the method of communication and whether it is one-on-one with the admin, private with the subcommittee, public with the applicant, private with other parties, or public with the applicant and other parties. Post meeting, the admin will post a summary of the current sentiment towards each application in the GMC Private channel for all members to see.</p>
+<h2 id="scheduling">Scheduling</h2>
+<p>The administrator will use the Doodle application to provide committee members with multiple meeting options for retrospective and awards meetings. The meeting time will be chosen based on the most popular option.</p>
+<h2 id="agenda">Agenda</h2>
+<p>An agenda will be prepared and hosted through the interactive agenda tool, Sesh. Sesh will allow each member to have ample time to share their opinions and viewpoints while optimizing the time spent on each topic. The agenda will include topics for discussion, decisions to be made, and any relevant presentations. Members are encouraged to ask the administrator to add items to the agenda ahead of time.</p>
+
+  </div>
+</section>
+<section class="doc-section" id="awards-process" data-num="08">
+  <div class="section-head">
+    <span class="section-num">08</span>
+    <h1>Awards Process</h1>
+  </div>
+  <div class="section-body">
+  
+<p>The awards process should be followed from RPIP-26 <a href="https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-26.md">https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-26.md</a> which is detailed below.</p>
+<ul>
+<li><p>Community members can submit grant, bounty, and retrospective award applications at any time</p>
+<ul>
+<li><p>Submissions received before the seventh of the month will be reviewed that month; if received after that, they will be queued for next month.</p></li>
+</ul></li>
+<li><p>The GMC will meet on or around the second Sunday of the month to make preliminary decisions and provide comments</p></li>
+<li><p>The GMC administrator will contact the submitter and:</p>
+<ul>
+<li><p>Share preliminary decision and rationale</p></li>
+<li><p>Work with submitter on edits, if desired</p></li>
+<li><p>Assign individual committee members for verification, if work is specialized</p></li>
+</ul></li>
+<li><p>The GMC will meet on or around the last Sunday of the month to make final approval/rejection decisions and provide comments</p></li>
+<li><p>Submitters are free to resubmit applications in later months if desired</p></li>
+<li><p>Prior to the first call for applications, the GMC <span class="ob-strong">SHALL</span> develop one or more rubrics by which to select winning grants and bounties. The rubric(s) <span class="ob-strong">SHALL</span> be publicly posted and anyone so interested in participating <span class="ob-strong">SHALL</span> be solicited in their development. The GMC <span class="ob-mild">MAY</span> choose to develop separate rubrics for grants, bounties, and retrospective awards.</p></li>
+<li><p>The GMC <span class="ob-mild">MAY</span> give retrospective awards for previously-completed work. Such applications <span class="ob-mild">MAY</span> be submitted on behalf of others rather than being self-nominated.</p></li>
+<li><p>Anyone <span class="ob-mild">MAY</span> file an RPIP disputing a grant, bounty, or retrospective award within two weeks of the announcement of recipients. Such an RPIP <span class="ob-strong">SHALL</span> be subject to a snapshot vote.</p></li>
+<li><p>Funds for grants and bounties <span class="ob-strong">SHALL</span> only be considered approved upon either the completion of the two-week waiting period without any objecting RPIPs, or the failure of any objecting RPIP snapshot votes.</p></li>
+<li><p>After the approval of BA032305, the GMC will grant a $100 RPL reward for bounty submissions, provided that the awarded bounty amount exceeds 100 RPL. https://discord.com/channels/405159462932971535/1140375701300723876</p></li>
+</ul>
+<h2 id="assessment-of-awards">Assessment of Awards</h2>
+<ul>
+<li><p>Recipients of Grants <span class="ob-strong">SHALL</span> update the GMC in a publicly-available document about their progress on at least a monthly basis.</p></li>
+<li><p>If a majority of the GMC agrees that a grant recipient is failing to provide the specified services to the protocol in a timely manner (as documented in the original application and in subsequent monthly updates), the GMC <span class="ob-strong">SHALL</span> publicly announce such a decision and cease any future payments. This decision <span class="ob-mild">MAY</span> be disputed by anyone through the creation of an RPIP within two weeks of the GMC's announcement. The RPIP <span class="ob-strong">SHALL</span> be subject to a snapshot vote.</p></li>
+<li><p>Any group or individual <span class="ob-mild">MAY</span> submit a publicly-available document to the GMC claiming successful completion of the bounty. The GMC <span class="ob-strong">SHALL</span> discuss all such applications. If a majority of the GMC agrees then the GMC <span class="ob-strong">SHALL</span> announce the award of the bounty. Anyone <span class="ob-mild">MAY</span> dispute the awarding of the bounty through the creation of an RPIP within two weeks of the GMC's announcement. The RPIP <span class="ob-strong">SHALL</span> be subject to a snapshot vote.</p></li>
+</ul>
+<h2 id="conflicts-of-interest">Conflicts of Interest</h2>
+<ul>
+<li><p>The GMC <span class="ob-strong">SHALL</span> abide by the following processes to minimize conflicts of interest:</p>
+<ul>
+<li><p>Any GMC member <span class="ob-neg">SHALL NOT</span> score, vote on, or participate in GMC discussions about any retrospective award for which they are nominated. They <span class="ob-mild">MAY</span> participate in the ratifying snapshot vote.</p></li>
+<li><p>Any GMC member who submits a grant application <span class="ob-strong">SHALL</span> abstain from scoring, voting on, or participating in GMC discussions about any grants during the application period for which they are an applicant. They may participate in the ratifying snapshot vote. They may also score, vote, and participate in discussions in future rounds during which their grant is ongoing, provided they have not submitted an application during that round for any new grants.</p></li>
+<li><p>Any GMC member who submits a bounty <span class="ob-strong">SHALL</span> not complete that bounty.</p></li>
+</ul></li>
+</ul>
+<h2 id="awarded-amounts">Awarded Amounts</h2>
+<ul>
+<li><p>To optimize efficient decision-making across applications and facilitate consensus, members are requested to indicate their preference for each applicant from the following options: 'Award at 133%' 'Award at 100%' 'Award at 66%' 'Award at 33%' 'Custom Amount' 'Defer with Further Consideration' 'Decline' The prevailing choice will be determined by the majority vote, requiring more than half of the total recorded votes. Selections indicating approval are regarded as affirmative votes, while 'Defer' and 'No' choices are deemed negative votes. In instances where a majority 'yes' decision emerges, but it did not receive more than half of the total votes, a ranked vote of the affirmative options is conducted for that application during the final award slate. Each application must receive votes from at least two committee members to pass. If a proposal is deferred due to a lack of consensus or a majority vote within a three-person committee, it will be deliberated on by the entire committee in the following cycle.</p></li>
+</ul>
+<p><a href="https://discord.com/channels/405159462932971535/1143248255426244618/1149116762282016828">Link to Discussion</a></p>
+<p><strong>Update:</strong> On November 21, 2024, the GMC voted in favor of:</p>
+<p><em>Add the "Award at 50%" option alongside the "Award at 66%" option</em></p>
+<p><a href="https://discord.com/channels/1109303903767507016/1307081002862116905/1309571218008965190">Link To Discussion</a></p>
+<h2 id="defer-to-pdao">Defer To PDAO</h2>
+<p>The GMC has a ‘Defer To pDAO’ decision on the GMC Decision sheet.</p>
+<p><strong>Requirements For Invocation</strong></p>
+<p>The majority of GMC members have:</p>
+<p>1) Expressed interest in the project's goal.</p>
+<p>2) Concluded that there is no clear evidence indicating interference with the protocol's current priorities.</p>
+<p>3) Identified a specific question they wish to pose to the pDAO before funding can be approved. This inquiry may stem from a variety of factors, such as the contentious nature of the topic, significant grant amounts, proposals perceived as beyond the GMC's scope, or intricacies requiring technical expertise beyond the GMC's current capabilities.</p>
+<p><strong>Defer To pDAO Process</strong></p>
+<ul>
+<li><p>The GMC Administrator will draft a forum post for the committee's review within 24 hours of the decision.</p></li>
+<li><p>The GMC will have 48 hours to review and provide feedback before the administrator posts it on the DAO forum.</p></li>
+<li><p>The forum post will encompass the application, the GMC's feedback, a sentiment poll, and a request for guidance from the pDAO.</p></li>
+<li><p>After ten days, the administrator will request a 7-day snapshot poll from Langers to approve or deny the application.</p></li>
+</ul>
+<p><a href="https://discord.com/channels/1109303903767507016/1238565221778460830/1243722556104642631">Link To Discussion</a></p>
+<h2 id="decision-award-language">Decision Award Language</h2>
+<ul>
+<li><p>To ensure uniformity, members are requested to designate their choice for each applicant from the set of alternatives:</p>
+<ul>
+<li><p>Approved - at X amt. (X may be what they requested or a modified number).</p></li>
+<li><p>Deferred - No decision has been reached yet, still in discussion with the author.</p></li>
+<li><p>Declined - because of Y. Submitters are welcome to refine, refactor and resubmit.</p></li>
+</ul></li>
+</ul>
+<p><a href="https://discord.com/channels/405159462932971535/1142142355877675059/1142142355877675059">Link to Discussion</a></p>
+<h2 id="final-slate-voting">Final Slate Voting</h2>
+<p>The GMC will utilize a three-stage voting system during the finalization of an awards cycle. The administrator will present a compilation of the current slate of awards and also ask the GMC to review the award commentary, and make any revisions where necessary.</p>
+<h3 id="stage-1-24-hours">Stage 1 (24 hours)</h3>
+<p><strong>Declare Amendments</strong> During this stage, GMC members will put forth any amendments they wish to propose regarding the final decisions. These amendments have the potential to alter the decision to any of the options outlined in the feedback sheet. For example, John might propose an amendment to revise RAXXXX funding to 100%, while Jane may revise GAXXXX funding to 66%. Jim, on the other hand, might suggest declining the BAXXXX application.</p>
+<h3 id="stage-2-48-hours">Stage 2 (48 hours)</h3>
+<p><strong>Amendment Discussion and Voting</strong> In this stage, the proposed amendments from Stage 1 will be compiled. Committee members are then invited to vote 'Yes', 'No', or 'Abstain' on each of the amendments brought forward during Stage 1. For an amendment to pass, it requires a majority vote—meaning more than half of all standing committee members must be in favor of it.</p>
+<h3 id="stage-3-24-hours">Stage 3 (24 hours) </h3>
+<p><strong>Vote To Reject Slate</strong> During this stage, committee members have a 24-hour window to collectively decide whether to accept or reject the entire slate of proposals. If a majority vote in favor of rejecting the slate is not attained, the slate will automatically be accepted. Following this decision, the 14-day objection window will commence, starting from the awards decision post made by the administrator.</p>
+<p><a href="https://discord.com/channels/405159462932971535/1155945066595090554/1159971086323163138">Link To Discussion</a></p>
+
+  </div>
+</section>
+<section class="doc-section" id="bounty-incentives" data-num="09">
+  <div class="section-head">
+    <span class="section-num">09</span>
+    <h1>Bounty Incentives</h1>
+  </div>
+  <div class="section-body">
+  
+<p>On May 28, 2024. The GMC passed the following incentives for bounties:</p>
+<ul>
+<li><p><strong>Proposal Incentive</strong> $50</p></li>
+<li><p><strong>Definition Incentive</strong> 2%, minimum $75</p></li>
+<li><p><strong>Support Incentive</strong> 2%, minimum $50</p></li>
+</ul>
+<p><a href="https://discord.com/channels/1109303903767507016/1241159673298686085/1244990813834838098">Link To Discussion</a></p>
+
+  </div>
+</section>
+<section class="doc-section" id="payments" data-num="10">
+  <div class="section-head">
+    <span class="section-num">10</span>
+    <h1>Payments</h1>
+  </div>
+  <div class="section-body">
+  
+<h2 id="payment-creation">Payment Creation</h2>
+<p>On or around the 13th of each month, the administrator will prepare a payment json for any member of the GMC to create a transaction for.</p>
+<p>The administrator will post in the GMC’s Discord ‘execute’ channel.</p>
+<p>All payments will be listed with the following format:</p>
+<ul>
+<li><p>Award Number - Project -recipient (recipient address) - Amount (Any applicable notes)</p></li>
+</ul>
+<p>Example:</p>
+<ul>
+<li><p>GA022301 - DeFi Page - opensourceventures.eth - 6.75 - final payment</p></li>
+</ul>
+<p>Payment recipients will be pinged if the administrator has their Discord handle.</p>
+<p>The following guide will be used: https://docs.google.com/document/d/1zfL9Gc3OBB2HMUKN5thviqLrq36A4WBfYtgwCMwKMQY/edit?usp=sharing</p>
+<h3 id="payment-addresses">Payment Addresses</h3>
+<p>Payment addresses must be submitted in the specified Discord channel (<a href="https://discord.com/channels/1109303903767507016/1164602603280289874">https://discord.com/channels/1109303903767507016/1164602603280289874</a>). The administrator will initiate prompts for awardees to share their addresses within this channel. Should anyone post their address in this channel without the administrator's prompt, verification of their identity will be conducted through cross-referencing by the administrator.</p>
+<h2 id="swap-creation---usdc">Swap Creation - USDC</h2>
+<p><strong>Primary Option – OTC:<br />
+</strong>For each monthly conversion, the GMC will first attempt to execute an over-the-counter (OTC) swap with a designated counterparty.</p>
+<p>On or around the 10th of each month at 00:00 UTC, the GMC will trigger the standard /ratio reading to lock the RPL↔︎USDC exchange rate for that month’s swap (“Rate Lock”). Prior to the Rate Lock, the GMC will notify the counterparty of the target notional amount of RPL to be converted to USDC, up to the budgeted monthly requirement, with the exact size determined by the GMC.</p>
+<p>Following the Rate Lock and upon GMC request, the counterparty will transfer the agreed USDC amount to the GMC multisignature wallet. After receipt and verification of funds, the GMC will transfer the corresponding RPL amount to the counterparty’s address, calculated using the Rate Lock value from 10th 00:00 UTC. No premium or discount is applied; the locked /ratio is the sole pricing reference.</p>
+<p>OTC swaps will only be used when the GMC has sufficient RPL in treasury to fulfill the month’s conversion in full; no IOUs or deferred settlements are permitted. The counterparty may remain pseudonymous to the public, provided appropriate internal verification occurs within the GMC (e.g., address whitelisting and contract address validation). Prior to releasing RPL, the GMC will verify token contract addresses, receipt of USDC, and correctness of amounts.</p>
+<p>The GMC will publish a public summary of each month’s swap, including amounts converted and the method used, while preserving counterparty pseudonymity.</p>
+<p><strong>Fallback:<br />
+</strong>If an OTC swap is unavailable or impractical in a given month, the transaction initiator will employ the CowSwap application within the multisignature wallet. They will establish a limit order with a one-month expiry, set at 10% below the current market price. The administrator will furnish the transaction initiator with the specific RPL amount for the swap, and the initiator will confirm that this amount corresponds to the amount of “guaranteed” awarded funds from the most recent award round.</p>
+<h2 id="rpl-calculations">RPL Calculations </h2>
+<ol type="1">
+<li><p>Award amounts for grants, bounties, and retrospective awards will be denominated in USD. RPL amounts will not be price locked at the time of award for grants and bounties. The GMC will take into account the requested token on the original application but ultimately has discretion on whether or not to pay with RPL or LUSD at the time of payment. For RPL calculations, the value of RPL will be assessed on the 13th of the month at 0:00 UTC from CoinGecko and rounded to the nearest RPL. Grants awarded prior to Tuesday, May 7, 2024 4:30 PM will not be affected. <a href="https://discord.com/channels/1109303903767507016/1229808761879924828/1234963418847383643">Link To Discussion</a></p></li>
+</ol>
+<h2 id="committee-stipends">Committee Stipends</h2>
+<p>Due to a growing workload and an upcoming budget increase, a more efficient system was needed to ensure fair compensation for members' contributions. On February 12 In the GMC voted <strong>against</strong> using RocketScrape and to use the following metrics for member compensation:</p>
+<ul>
+<li><p>Message Count (25%)</p></li>
+<li><p>Decisions Submitted (50%)</p></li>
+<li><p>Meeting Attendance (15%)</p></li>
+<li><p>Signed Transactions (10%)</p></li>
+</ul>
+<p>The first payment where this will take effect was March 2025.</p>
+
+  </div>
+</section>
+<section class="doc-section" id="treasury---stablecoin" data-num="11">
+  <div class="section-head">
+    <span class="section-num">11</span>
+    <h1>Treasury - Stablecoin</h1>
+  </div>
+  <div class="section-body">
+  
+<p>Starting in Round 26, the amount to be swapped from RPL to USDC will be determined at the time each award is approved. For grants without a fixed amount — such as those with ranges or performance-based incentives — the minimum guaranteed amount will be used.</p>
+<p>The actual swap will occur at the time of regular monthly payments.</p>
+<p><strong>Key Points:</strong></p>
+<ul>
+<li><p>Applies to all awards that pay out (all or a portion of) the award after the acceptance round.</p></li>
+<li><p>For fixed-amount grants:</p>
+<ul>
+<li><p>Any portion being paid during the upcoming payment cycle will remain in RPL.</p></li>
+<li><p>The remaining amount will be swapped to USDC during the same payment cycle.</p></li>
+</ul></li>
+<li><p>For grants with ranges or incentive components, only the minimum guaranteed amount will be swapped.</p></li>
+<li><p>Grants that had funds swapped to USDC will be paid in USDC.</p></li>
+<li><p>If the final payout exceeds the minimum, the difference will be paid in RPL.</p></li>
+<li><p>Swaps are scheduled alongside regular payments, not executed immediately at award approval.</p></li>
+<li><p>Ensures that stablecoins are directly tied to actual disbursements, avoiding idle reserves.</p></li>
+<li><p>Avoids past strategies where stablecoins were not clearly earmarked or effective.</p></li>
+</ul>
+<p><strong>Considerations:</strong></p>
+<p>Introduces some short-term RPL sell pressure, but in targeted, controlled amounts.</p>
+<p>More transparent and operationally simple than gradual stable reserve buildup.</p>
+<p>May reduce long-term treasury flexibility due to reactive rather than proactive swaps.</p>
+<p><a href="https://discord.com/channels/1109303903767507016/1385715326833922251">Link To Vote</a></p>
+<p><em>The GMC switched from BOLD to USDC due to grantee requests after <a href="https://discord.com/channels/1109303903767507016/1532746536646348971/1536728958702456853">voting</a> on August 11, 2026.</em></p>
+
+  </div>
+</section>
+<section class="doc-section" id="decision-making-1" data-num="12">
+  <div class="section-head">
+    <span class="section-num">12</span>
+    <h1>Decision Making</h1>
+  </div>
+  <div class="section-body">
+  
+<p>The GMC will follow a structured process for decision-making during critical decision points. The standard process for decision making is as follows:</p>
+<ul>
+<li><p>The administrator will create a private GMC thread that explains the topic and has a sentiment poll.</p></li>
+<li><p>After seven days, an official GMC vote will be created. The decision will be made through a single choice vote, where each member of the GMC selects ‘Yes’, ‘No’ or ‘Abstain. The decision that receives the majority of the votes cast by the GMC members will be recorded within the Standard Operating Procedures document, and the Member Activity sheet. In the event that no choice meets the threshold (no choice receives the majority of the votes), or if multiple choices receive an equal number of votes, The GMC has 7 days to engage in further discussions to reevaluate the choices, review the discussion, and reconsider their vote. Within 7 days they will hold another single choice vote. If after another seven day process, the results are the same, the administrator will be given the tie-breaking vote.</p></li>
+</ul>
+
+  </div>
+</section>
+<section class="doc-section" id="documentation" data-num="13">
+  <div class="section-head">
+    <span class="section-num">13</span>
+    <h1>Documentation</h1>
+  </div>
+  <div class="section-body">
+  
+<h2 id="standard-operating-procedures">Standard Operating Procedures</h2>
+<p>This document outlines the processes of the GMC. Minor, non-substantive revisions for clarity can be made by the administrator. Any GMC member can challenge the document's operations. Revisions with substantial impact undergo the Decision Making process detailed above.</p>
+<h2 id="member-activity-sheet">Member Activity Sheet</h2>
+<p>The administrator will maintain a GMC Member Activity sheet that will be made available to the public. The document will contain the following tabs:</p>
+<ul>
+<li><p>Meeting Attendance - Meetings that are not given at least 72 hours notice, will not be recorded. Weekly meetings will be recorded whether or not notice is provided.</p></li>
+<li><p>Transactions - All completed transactions will be recorded.</p></li>
+<li><p>Channel Activity - Members total post amounts in #governance and #gmc-discussions will be recorded monthly.</p></li>
+<li><p>Forum Statistics - Recent read time, and read time on the dao forum will be recorded.</p></li>
+<li><p>Awards Cycles - Members will be marked as either ‘Scored’, ‘Unable To Score’ or ‘Not Scored. The definitions are as followed:</p>
+<ul>
+<li><p>Scored - The committee member submitted their feedback and scoring on time, and the administrator provided seven (7) days notice and deadlines within the private GMC channel for the deadline.</p></li>
+<li><p>Unable to Score - The committee member was not a part of the GMC roster during that award cycle OR the administrator did not provide seven (7) days notice for the deadline.</p></li>
+</ul></li>
+<li><p>Voting Decisions - All members will have their ‘Yes’, ‘No’, and ‘Abstain’ votes on decisions recorded.</p></li>
+</ul>
+<p><a href="https://discord.com/channels/405159462932971535/1139283866767589416/1140382131487518921">Link To Discussion</a></p>
+<p><a href="https://docs.google.com/spreadsheets/d/1oxOioCXoVIqY4aFS9mEgHMgK18QLEfJcwlZk2-l6cfc/edit?usp=sharing">Link To Member Activity Sheet</a></p>
+<h2 id="calendar">Calendar</h2>
+<p>The administrator will assume responsibility for managing a comprehensive Google Calendar encompassing critical deadlines, essential meetings, and other significant events.</p>
+<h2 id="awards-ledger">Awards Ledger</h2>
+<p>The administrator oversaw <a href="https://github.com/rocket-pool/RPIPs/blob/main/RPIPs/RPIP-29.md">RPIP-29</a>, however it was sunset because it was time intensive, had little to no usage, and was difficult to get reviewed.</p>
+<p><a href="https://discord.com/channels/405159462932971535/774497904559783947/1347335342461685921">Link To Discussion</a></p>
+
+  </div>
+</section>
+<section class="doc-section" id="community-reporting" data-num="14">
+  <div class="section-head">
+    <span class="section-num">14</span>
+    <h1>Community Reporting</h1>
+  </div>
+  <div class="section-body">
+  
+<ul>
+<li><p>The GMC Member Activity sheet will be updated monthly and accessible to the community.</p></li>
+<li><p>Near the end of each month, the administrator will post a treasury update to the protocol DAO forum which will include the GMC’s budget, inflows, and outflows.</p></li>
+<li><p>The Standard Operating Procedures document will be made available to the protocol DAO at all times.</p></li>
+</ul>
+
+  </div>
+</section>
+<section class="doc-section" id="review" data-num="15">
+  <div class="section-head">
+    <span class="section-num">15</span>
+    <h1>Review</h1>
+  </div>
+  <div class="section-body">
+  
+<ul>
+<li><p>In order to open a qualitative line of feedback from the GMC to the DAO, when applicable the administrator will post a review and recap of the committee to the DAO forum. The recap will include new processes the GMC has developed recently and any other important information. The GMC will gauge sentiment on the direction of the committee. There will be votes on:</p>
+<ul>
+<li><p>Level of risk the GMC should be taking.</p></li>
+<li><p>Areas / domains of focus the GMC should be funding with priority.</p></li>
+</ul></li>
+</ul>
+
+  </div>
+</section>
+<section class="doc-section" id="continual-improvement" data-num="16">
+  <div class="section-head">
+    <span class="section-num">16</span>
+    <h1>Continual Improvement</h1>
+  </div>
+  <div class="section-body">
+  
+<p>Based on feedback and outcomes, committee members are encouraged to follow the Decision Making process outlined in this document to make continual improvements to the process.</p>
+
+  </div>
+</section>
+        <p class="no-results" id="noResults">No matching sections. Try a different search term.</p>
+      </div>
+
+      <footer class="doc-footer">
+        This page is a reference rendering of the GMC Standard Operating Procedures document for the Rocket Pool community. In case of any discrepancy, the committee's canonical document governs.
+      </footer>
+    </main>
+  </div>
+</div>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="app.js"></script>
+</body>
+</html>
